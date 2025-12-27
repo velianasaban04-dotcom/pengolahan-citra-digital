@@ -1,0 +1,107 @@
+/* RESET DASAR */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #1e88e5;
+  color: white;
+}
+
+/* NAVIGASI */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #1565c0;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* KONTEN UTAMA */
+main {
+  max-width: 900px; /* INI KUNCI SUPAYA TIDAK RATA KIRI */
+  margin: 40px auto; /* bikin ke tengah */
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* JUDUL */
+h2,
+h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+p {
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+/* WELCOME */
+.welcome {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* LIST */
+ul,
+ol {
+  margin-left: 25px;
+  margin-bottom: 20px;
+}
+
+/* TOMBOL */
+.tombol-home {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e88e5;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0d47a1;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e88e5;
+  color: white;
+  margin-top: 40px;
+}
